@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; img-src 'self' https://images.unsplash.com data:; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="robots" content="index, follow" />
+    <meta name="description" content="SehatKita - Platform layanan kesehatan terpadu" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="navbar-container" aria-label="Navigasi utama">
+        <div class="navbar-content">
+          <a href="#/" class="navbar-brand">
+            <i class="fas fa-stethoscope"></i>
+            <span>SehatKita</span>
+          </a>
+          <div class="navbar-menu">
+            <a href="#/" data-page="home">Beranda</a>
+            <a href="#/layanan" data-page="layanan">Layanan</a>
+            <a href="#/dokter" data-page="dokter">Dokter</a>
+            <a href="#/artikel" data-page="artikel">Artikel</a>
+            <a href="#/pemeriksaan" data-page="pemeriksaan">Pemeriksaan</a>
+            <a href="#/kontak" data-page="kontak">Kontak</a>
+            <a href="#/reservasi" class="btn-primary">Reservasi</a>
+          </div>
+          <div class="navbar-toggle">
+            <a
+              href="#/reservasi"
+              class="btn-primary"
+              style="font-size: 0.875rem; padding: 0.5rem 1rem"
+              >Reservasi</a
+            >
+            <button id="menu-toggle-btn" aria-label="Buka menu" data-action="toggle-menu"
+              style="
+                background: none;
+                border: none;
+                cursor: pointer;
+                padding: 0.5rem;
+              "
+            >
+              <i class="fas fa-bars" style="font-size: 1.5rem"></i>
+            </button>
+          </div>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+          <a href="#/" data-page="home" data-action="toggle-menu">Beranda</a>
+          <a href="#/layanan" data-page="layanan" data-action="toggle-menu"
+          >Layanan</a
+        >
+          <a href="#/dokter" data-page="dokter" data-action="toggle-menu"
+            >Dokter</a
+          >
+          <a href="#/artikel" data-page="artikel" data-action="toggle-menu"
+            >Artikel</a
+          >
+          <a
+            href="#/pemeriksaan"
+            data-page="pemeriksaan"
+            data-action="toggle-menu"
+            >Pemeriksaan</a
+          >
+          <a href="#/kontak" data-page="kontak" data-action="toggle-menu"
+            >Kontak</a
+          >
+          <a href="#/reservasi" class="btn-primary" data-action="toggle-menu"
+            >Reservasi</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main id="app" role="main"></main>
+
+    <footer role="contentinfo">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <i class="fas fa-stethoscope"></i> <span>SehatKita</span>
+            </div>
+            <p class="footer-about">
+              Platform layanan kesehatan terpadu untuk masyarakat Indonesia.
+              Menyediakan informasi layanan, dokter, edukasi, dan alat bantu
+              kesehatan.
+            </p>
+            <div class="footer-contact">
+              <div>
+                <i class="fas fa-location-dot"></i> Jl. Soekarno-Hatta No.123,
+                Kota Malang.
+              </div>
+              <div><i class="fas fa-phone"></i> +62 21 555 6666</div>
+              <div><i class="fas fa-envelope"></i> info@sehatkita.id</div>
+              <div><i class="fas fa-clock"></i> Senin-Sabtu: 08:00 - 21:00</div>
+            </div>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook" rel="noopener noreferrer" target="_blank">
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h3>Layanan</h3>
+            <ul>
+              <li><a href="#/layanan">Kesehatan Umum</a></li>
+              <li><a href="#/layanan">Spesialis Anak</a></li>
+              <li><a href="#/layanan">Penyakit Dalam</a></li>
+              <li><a href="#/layanan">Kesehatan Gigi</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Dukungan</h3>
+            <ul>
+              <li><a href="#/kontak">Kontak Kami</a></li>
+              <li><a href="#/kontak">FAQ</a></li>
+              <li><a href="#/kontak">Kebijakan Privasi</a></li>
+              <li><a href="#/kontak">Syarat Penggunaan</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Informasi</h3>
+            <ul>
+              <li><a href="#/artikel">Artikel Kesehatan</a></li>
+              <li><a href="#/dokter">Direktori Dokter</a></li>
+              <li><a href="#/layanan">Layanan Kami</a></li>
+              <li><a href="#/reservasi">Buat Reservasi</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 SehatKita. Semua hak dilindungi.
+            <span style="color: var(--primary-500)">@YeQiu</span>
+          </p>
+          <p>Data sekedar demonstrasi bukan informasi fasilitas nyata.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

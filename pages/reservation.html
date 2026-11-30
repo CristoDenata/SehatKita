@@ -1,0 +1,41 @@
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div><p>Jadwalkan kunjungan</p><h2>Reservasi</h2></div>
+    </div>
+    <form id="reservation-form" class="service-card" style="max-width:42rem">
+      <label>Nama Lengkap
+        <input required type="text" name="nama" placeholder="Masukkan nama lengkap Anda">
+      </label>
+      <label>Pilih Layanan
+        <select required name="layanan">
+          <option value="">Pilih layanan</option>
+          <option value="Kesehatan Umum">Kesehatan Umum</option>
+          <option value="Spesialis Anak">Spesialis Anak</option>
+          <option value="Kesehatan Gigi">Kesehatan Gigi</option>
+          <option value="Penyakit Dalam">Penyakit Dalam</option>
+          <option value="Kesehatan Paru-paru">Kesehatan Paru-paru</option>
+          <option value="Orthopedi">Orthopedi</option>
+        </select>
+      </label>
+      <label>Nomor WhatsApp
+        <input required type="tel" name="whatsapp" placeholder="08xxxxxxxxxx">
+      </label>
+      <label>Pilih Dokter
+        <select name="dokter">
+          <option value="">Semua dokter</option>
+          <option value="Dr. Amanda Sari">Dr. Amanda Sari — Penyakit Dalam</option>
+          <option value="Dr. Budi Santoso">Dr. Budi Santoso — Spesialis Anak</option>
+          <option value="Dr. Clara Winata">Dr. Clara Winata — Spesialis Gigi</option>
+          <option value="Dr. Dedi Prasetyo">Dr. Dedi Prasetyo — Spesialis Kulit</option>
+          <option value="Dr. Elena Putri">Dr. Elena Putri — Spesialis Mata</option>
+          <option value="Dr. Farhan Akbar">Dr. Farhan Akbar — Spesialis Jantung</option>
+        </select>
+      </label>
+      <label>Ketentuan
+        <textarea name="keterangan" placeholder="Jelaskan keluhan atau kebutuhan Anda"></textarea>
+      </label>
+      <button class="btn-primary" type="submit">Kirim Reservasi <i class="fas fa-arrow-right"></i></button>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div><p>Kenali kondisi tubuh</p><h2>Pemeriksaan Kesehatan</h2></div>
+    </div>
+    <div class="cards-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+        <h3>Pemeriksa Gejala</h3>
+        <p>Jawab beberapa pertanyaan untuk mendapatkan informasi awal mengenai gejala Anda.</p>
+        <button class="btn-primary" style="margin-top:1rem;width:100%;" data-action="alert-symptom">Mulai Pemeriksaan</button>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-weight-scale"></i></div>
+        <h3>Kalkulator BMI</h3>
+        <p>Hitung indeks massa tubuh dan ketahui kategori berat badan Anda.</p>
+        <div style="margin-top:1rem;">
+          <label style="font-weight:600;">Tinggi Badan (cm)</label>
+          <input type="number" id="tinggi" placeholder="Masukkan tinggi badan" style="width:100%;padding:.75rem;margin:.4rem 0 1rem;border:1px solid #d1d5db;border-radius:.5rem">
+          <label style="font-weight:600;">Berat Badan (kg)</label>
+          <input type="number" id="berat" placeholder="Masukkan berat badan" style="width:100%;padding:.75rem;margin:.4rem 0 1rem;border:1px solid #d1d5db;border-radius:.5rem">
+          <button class="btn-primary" style="width:100%;" data-action="bmi-calc">Hitung BMI</button>
+          <div id="bmi-result" style="margin-top:1rem;font-weight:600;color:var(--primary-700);"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
